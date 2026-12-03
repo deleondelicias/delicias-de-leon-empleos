@@ -5,12 +5,12 @@
 
 const VACANTES = [
   {
-    puesto: "Repartidor en Motocicleta y Producción de Alimentos (5 horas)",
+    puesto: "Producción de Alimentos (Turno Mañana)",
     tipo: "Operativo",
-    ubicacion: "Punto de venta y local de producción",
+    ubicacion: "Local de producción",
     descripcion:
-      "Horario de 7:00 a.m. a 12:00 p.m. (5 horas), un día libre a la semana. Dos funciones en un mismo puesto: entregas a domicilio (delivery) y producción de alimentos (elaboración de empanadas). Pago: RD$11,470 mensual.",
-    requisitos: "Licencia de conducir motocicleta vigente y experiencia manejando.",
+      "Horario de 6:40 a.m. a 2:00 p.m. (sábados hasta las 2:30 p.m., domingos hasta las 3:00 p.m.). Un día libre a la semana. Elaboración y freído de empanadas y limpieza del área de producción. Seguro de salud. Pago: RD$11,702 mensual.",
+    requisitos: "Disponibilidad de horario indicado, incluyendo sábados y domingos.",
   },
   {
     puesto: "Venta y Servicio al Cliente (Turno Tarde - 5 horas)",
